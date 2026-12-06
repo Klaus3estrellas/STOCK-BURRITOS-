@@ -77,28 +77,27 @@
       <div class="flex items-center gap-3">
         <!-- Mascota Burro Animada (carga burro.png del repo o usa respaldo vectorial si aún no se subió) -->
         <div class="relative w-12 h-12 rounded-2xl bg-cherryBlush border border-cherry/20 shadow-xs overflow-hidden flex items-center justify-center shrink-0 donkey-float">
-  <svg class="w-11 h-11" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <!-- Orejas -->
-    <path d="M38 48 L24 12 C23 8 30 6 33 11 L49 41 Z" fill="#8C8580" stroke="#3A2321" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M39 42 L29 17 L45 39 Z" fill="#E8D5D2"/>
-    <path d="M82 48 L96 12 C97 8 90 6 87 11 L71 41 Z" fill="#8C8580" stroke="#3A2321" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M81 42 L91 17 L75 39 Z" fill="#E8D5D2"/>
-    <!-- Mechón -->
-    <path d="M51 37 L60 23 L63 35 L71 26 L68 39 Z" fill="#3A2321"/>
-    <!-- Cabeza -->
-    <ellipse cx="60" cy="64" rx="25" ry="27" fill="#9A938E" stroke="#3A2321" stroke-width="3"/>
-    <!-- Ojos -->
-    <circle cx="50" cy="56" r="5.5" fill="#F5F3E8" stroke="#3A2321" stroke-width="2.2"/>
-    <circle cx="70" cy="56" r="5.5" fill="#F5F3E8" stroke="#3A2321" stroke-width="2.2"/>
-    <circle cx="51" cy="56" r="2.4" fill="#3A2321"/>
-    <circle cx="69" cy="56" r="2.4" fill="#3A2321"/>
-    <!-- Hocico y sonrisa -->
-    <ellipse cx="60" cy="78" rx="19" ry="13.5" fill="#EDEBDD" stroke="#3A2321" stroke-width="3"/>
-    <circle cx="52" cy="74" r="2.5" fill="#3A2321"/>
-    <circle cx="68" cy="74" r="2.5" fill="#3A2321"/>
-    <path d="M49 82 Q60 91 71 82" stroke="#801010" stroke-width="3.2" stroke-linecap="round" fill="none"/>
-  </svg>
-</div>
+          <img id="header-donkey-img" src="./burro.png" alt="Mascota Burro"
+            class="w-full h-full object-cover"
+            onerror="this.style.display='none'; document.getElementById('header-donkey-fallback').classList.remove('hidden');" />
+          <svg id="header-donkey-fallback" class="hidden w-10 h-10" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="120" height="120" rx="24" fill="#E8D5D2"/>
+            <path d="M40 50 L28 16 C27 12 33 10 36 14 L50 42 Z" fill="#8C8580" stroke="#3A2321" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M41 44 L33 21 L47 41 Z" fill="#D9A79C"/>
+            <path d="M80 50 L92 16 C93 12 87 10 84 14 L70 42 Z" fill="#8C8580" stroke="#3A2321" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M79 44 L87 21 L73 41 Z" fill="#D9A79C"/>
+            <path d="M52 38 L60 26 L63 36 L70 28 L68 40 Z" fill="#3A2321"/>
+            <ellipse cx="60" cy="64" rx="24" ry="26" fill="#9A938E" stroke="#3A2321" stroke-width="3"/>
+            <circle cx="51" cy="56" r="5" fill="#F5F3E8" stroke="#3A2321" stroke-width="2"/>
+            <circle cx="69" cy="56" r="5" fill="#F5F3E8" stroke="#3A2321" stroke-width="2"/>
+            <circle cx="52" cy="56" r="2.2" fill="#3A2321"/>
+            <circle cx="68" cy="56" r="2.2" fill="#3A2321"/>
+            <ellipse cx="60" cy="77" rx="18" ry="13" fill="#DEC8B8" stroke="#3A2321" stroke-width="3"/>
+            <circle cx="53" cy="74" r="2.5" fill="#3A2321"/>
+            <circle cx="67" cy="74" r="2.5" fill="#3A2321"/>
+            <path d="M50 82 Q60 90 70 82" stroke="#801010" stroke-width="3" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
 
         <div class="flex flex-col">
           <span id="today-label" class="text-sm font-bold text-cherry capitalize leading-tight"></span>
